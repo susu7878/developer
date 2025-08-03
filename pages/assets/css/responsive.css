@@ -1,0 +1,111 @@
+
+@media screen and (max-width:576px){
+    .search-bar i{
+        display: none;
+    }
+}
+
+@media screen and (max-width: 768px) {
+   .home-page ol a li,.tag{
+        display: none;
+    }  
+    .swiper-button-prev,.swiper-button-next{
+        color: var(--theme-secondary);
+        padding: 30px;
+        border-radius: 50%;
+        background-color: #ffffff38;
+        font-size: 0.20rem;
+    }
+    .com-photo{
+        margin: 20px auto;
+    }
+    .self-info{
+        display: grid;
+        grid-template-columns: auto auto;
+        justify-content: space-evenly;
+    }
+  
+}
+
+@media screen and (max-width:990px){
+    .social-media span,.search-bar input{
+        display:none;  
+    }
+    .experiences{
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+    footer .container{
+        display: grid;
+        grid-template-columns: auto auto;
+        gap: 2rem;
+    }
+}
+@media screen and (min-width: 768px) {
+    .developer-info{
+        display: grid;
+        grid-template-columns: auto auto;
+        gap: 15px;
+    }
+    .about-me-info{
+        display: grid;
+        grid-template-columns: auto auto;
+        gap: 20px;
+    }
+    .scop{
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+    .swiper-button-prev,.swiper-button-next{
+        color: var(--theme-secondary);
+        padding: 40px;
+        border-radius: 50%;
+        background-color: #ffffff38;
+        font-size: 2rem;
+    }
+    .blogs{
+        display: grid;
+        grid-template-columns: auto auto;
+        gap: 20px;
+    }
+    .self-info{
+        display: grid;
+        grid-template-columns: auto auto auto auto;
+        justify-content: space-between;
+    }
+
+}
+@media screen and (min-width:990px){
+    .search-bar {
+        position: relative;
+        top: -40%;
+    }
+    .search-bar form i {
+        position: absolute;
+        bottom: -50%;
+        right: 3px; 
+        transform: translateY(-50%);
+        color: black;
+        pointer-events: none;
+    }
+    .experiences{
+        grid-template-columns: auto auto auto auto;
+    }
+    footer .container{
+        display: grid;
+        grid-template-columns: auto auto auto auto;
+    }
+ 
+}
+
+@media (min-width: 1024px) {
+    .information{
+        display: grid;
+         grid-template-columns:auto auto auto; 
+        gap:0 30px;
+    }
+    .navigation-bar,.tag{
+        display: block !important;
+        display: flex;
+    }
+  }
